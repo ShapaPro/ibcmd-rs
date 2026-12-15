@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 38581423932af4314b2ea4bab76f2fc3b91ff343
+          ref: 404c72d85d483592c8fc2fd0a95d0718e064043b
           submodules: true
           persist-credentials: false
       - run: git rev-parse HEAD && sw_vers && uname -m && rustc -V
